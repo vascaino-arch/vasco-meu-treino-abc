@@ -1,4 +1,4 @@
-const CACHE_NAME='juan-treino-abc-v18-1-decimal';
+const CACHE_NAME='juan-treino-abc-v18-2-flex';
 const APP_SHELL=['./','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./supabase-config.js'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await Promise.allSettled(APP_SHELL.map(p=>cache.add(new Request(p,{cache:'reload'}))));await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('juan-treino-abc-')&&k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim();})()));
