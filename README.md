@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 17.0
+# JUAN — Meu Treino ABC 18.0
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -46,3 +46,6 @@ https://vascaino-arch.github.io/vasco-meu-treino-abc/
 No plano Free, o Supabase oferece uma cota inicial adequada a projetos pessoais, mas pode pausar projetos com pouca atividade durante uma semana. Os dados permanecem guardados e o projeto pode ser reativado pelo painel. Confira os limites vigentes antes de depender do serviço para uso contínuo.
 
 A hospedagem GitHub Pages e o uso do Supabase dependem dos limites e condições dos planos vigentes.
+
+## Aeróbico diário (18.0)
+Ficha independente, registro de sessões com duração, velocidade, inclinação, frequência cardíaca, distância e resistência opcionais. Dados no objeto `state.cardio18`, incluído no backup e no payload existente do Supabase, sem migração SQL. Atualize todos os dispositivos antes de registrar novos treinos.

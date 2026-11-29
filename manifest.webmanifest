@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "JUAN — Meu Treino ABC 17.0",
+  "name": "JUAN — Meu Treino ABC 18.0",
   "short_name": "Treino ABC",
-  "description": "Planejador pessoal de musculação com login e sincronização de treinos entre dispositivos.",
+  "description": "Musculação, aeróbico diário e sincronização de treinos.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
