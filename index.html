@@ -70,7 +70,7 @@
 <h3>Minha ficha de aeróbico</h3><div id="cardioPlan18"></div>
 <div class="cardioActions18"><button type="button" id="cardioAddPlan18">＋ Adicionar à ficha</button><button type="button" class="primary" id="cardioAddLog18">✓ Registrar aeróbico</button></div>
 <dialog id="cardioDialog18" class="dialog8"><form id="cardioForm18"><div class="cardioHead18"><h2 id="cardioFormTitle18">Registrar aeróbico</h2><button type="button" id="cardioClose18" aria-label="Fechar">×</button></div>
-<label>Atividade<select id="cardioType18" required><option value="treadmill">Esteira</option><option value="run">Corrida ao ar livre</option><option value="walk">Caminhada ao ar livre</option><option value="stationary">Bicicleta ergométrica</option><option value="bike">Bicicleta ao ar livre</option></select></label>
+<label>Atividade<select id="cardioType18" required><option value="treadmill">Esteira</option><option value="run">Corrida ao ar livre</option><option value="walk">Caminhada ao ar livre</option><option value="stationary">Bicicleta ergométrica</option><option value="bike">Bicicleta ao ar livre</option><option value="elliptical">Transport (Elíptico)</option></select></label>
 <label id="cardioDateLabel18">Data<input id="cardioDate18" type="date"></label>
 <div class="cardioFields18"><label>Tempo (min)<input id="cardioMinutes18" type="number" min="0.1" max="1440" step="any" required placeholder="30"></label>
 <label>Velocidade média (km/h)<input id="cardioSpeed18" type="text" inputmode="decimal" maxlength="16" placeholder="Ex.: 5,3"></label>
@@ -355,7 +355,7 @@ el('export').onclick=exportBackup;el('backupQuick11').onclick=exportBackup;el('b
 <script>
 (function(){
 const e=id=>document.getElementById(id);
-const names={treadmill:'Esteira',run:'Corrida ao ar livre',walk:'Caminhada ao ar livre',stationary:'Bicicleta ergométrica',bike:'Bicicleta ao ar livre'};
+const names={treadmill:'Esteira',run:'Corrida ao ar livre',walk:'Caminhada ao ar livre',stationary:'Bicicleta ergométrica',bike:'Bicicleta ao ar livre',elliptical:'Transport (Elíptico)'};
 let mode='log',editing=null;
 const today=()=>localDate(new Date());
 function data(){const c=state.cardio18;return {plan:Array.isArray(c?.plan)?c.plan.filter(x=>x&&names[x.type]&&typeof x.id==='string'):[],sessions:Array.isArray(c?.sessions)?c.sessions.filter(x=>x&&names[x.type]&&typeof x.id==='string'&&typeof x.date==='string'):[]};}
