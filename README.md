@@ -49,3 +49,7 @@ A hospedagem GitHub Pages e o uso do Supabase dependem dos limites e condições
 
 ## Aeróbico diário (18.0)
 Ficha independente, registro de sessões com duração, velocidade, inclinação, frequência cardíaca, distância e resistência opcionais. Dados no objeto `state.cardio18`, incluído no backup e no payload existente do Supabase, sem migração SQL. Atualize todos os dispositivos antes de registrar novos treinos.
+
+
+## Versão 18.3
+Instruções de instalação do PWA específicas para Brave desktop e Android, apresentadas quando o navegador não fornece o prompt automático de instalação.
