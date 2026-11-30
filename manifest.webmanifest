@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "JUAN — Meu Treino ABC 18.3",
+  "name": "JUAN — Meu Treino ABC 18.4",
   "short_name": "Treino ABC",
-  "description": "Musculação, aeróbico e abdominais com rotina flexível e sincronização de treinos.",
+  "description": "Treinos sincronizados na nuvem por padrão, com cópia local preservada e opção de restaurar.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
