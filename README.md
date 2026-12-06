@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.0
+# JUAN — Meu Treino ABC 18.5
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -53,3 +53,10 @@ Ficha independente, registro de sessões com duração, velocidade, inclinação
 
 ## Versão 18.3
 Instruções de instalação do PWA específicas para Brave desktop e Android, apresentadas quando o navegador não fornece o prompt automático de instalação.
+
+
+## Layout responsivo — versão 18.5
+- Desktop em paisagem: aproveita a largura do monitor e mantém painéis em colunas.
+- Monitor em retrato: reorganiza o conteúdo em uma coluna, com navegação compacta.
+- Celular: botões e formulários adaptados ao toque, sem rolagem horizontal.
+- Manifesto PWA configurado para permitir orientação horizontal ou vertical.
