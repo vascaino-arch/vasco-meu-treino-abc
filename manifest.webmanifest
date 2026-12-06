@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "JUAN — Meu Treino ABC 18.5",
+  "name": "JUAN — Meu Treino ABC 18.6",
   "short_name": "Treino ABC",
-  "description": "Aplicativo de treino com layout responsivo para desktop horizontal, monitor vertical e celular, com sincronização entre dispositivos.",
+  "description": "Aplicativo de treino com faixas estimadas de frequência cardíaca por idade, fichas e sincronização.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

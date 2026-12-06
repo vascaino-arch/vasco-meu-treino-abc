@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.5
+# JUAN — Meu Treino ABC 18.6
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -60,3 +60,12 @@ Instruções de instalação do PWA específicas para Brave desktop e Android, a
 - Monitor em retrato: reorganiza o conteúdo em uma coluna, com navegação compacta.
 - Celular: botões e formulários adaptados ao toque, sem rolagem horizontal.
 - Manifesto PWA configurado para permitir orientação horizontal ou vertical.
+
+
+## Faixas de frequência cardíaca — versão 18.6
+- Idade editável, com valor inicial de 37 anos e salvamento junto aos dados do treino.
+- FC máxima estimada por 220 − idade.
+- Faixa moderada de referência: 65–75% da FC máxima estimada.
+- Faixa vigorosa: 76–96% da FC máxima estimada.
+- Referência de intervalos intensos voltados ao VO₂máx: 90–95% da FC máxima estimada.
+- As faixas são referências populacionais, não substituem teste individual; FatMax varia entre pessoas e condições.
