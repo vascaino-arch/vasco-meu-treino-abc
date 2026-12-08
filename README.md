@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.7
+# JUAN — Meu Treino ABC 18.8
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -73,3 +73,7 @@ Instruções de instalação do PWA específicas para Brave desktop e Android, a
 
 ## Versão 18.7 — 08/12/2026
 Cronômetro de ficha A/B/C/ABS com pausa, retomada e encerramento ao abrir o registro. A duração em segundos é gravada no diário, calendário, backup e payload existente da nuvem. Registros anteriores não recebem duração inventada. A duração mensal de musculação exclui ABS e aeróbico. Atualize todos os dispositivos antes de registrar novas sessões. O aeróbico mantém o fluxo manual.
+
+
+## Versão 18.8 — 08/12/2026
+Ao iniciar, escolha A/B/C/ABS em uma janela. A contagem começa na seleção e abre a ficha correspondente. Cronômetro flutuante compacto e semitransparente com pausa/retomada e finalizar/registrar; tocar no tempo volta à ficha ativa. Mantém a duração e a sincronização existentes. Aeróbico sem mudanças.
