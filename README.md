@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.6
+# JUAN — Meu Treino ABC 18.7
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -69,3 +69,7 @@ Instruções de instalação do PWA específicas para Brave desktop e Android, a
 - Faixa vigorosa: 76–96% da FC máxima estimada.
 - Referência de intervalos intensos voltados ao VO₂máx: 90–95% da FC máxima estimada.
 - As faixas são referências populacionais, não substituem teste individual; FatMax varia entre pessoas e condições.
+
+
+## Versão 18.7 — 08/12/2026
+Cronômetro de ficha A/B/C/ABS com pausa, retomada e encerramento ao abrir o registro. A duração em segundos é gravada no diário, calendário, backup e payload existente da nuvem. Registros anteriores não recebem duração inventada. A duração mensal de musculação exclui ABS e aeróbico. Atualize todos os dispositivos antes de registrar novas sessões. O aeróbico mantém o fluxo manual.
