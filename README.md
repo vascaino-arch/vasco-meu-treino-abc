@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.8
+# JUAN — Meu Treino ABC 18.9
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -77,3 +77,7 @@ Cronômetro de ficha A/B/C/ABS com pausa, retomada e encerramento ao abrir o reg
 
 ## Versão 18.8 — 08/12/2026
 Ao iniciar, escolha A/B/C/ABS em uma janela. A contagem começa na seleção e abre a ficha correspondente. Cronômetro flutuante compacto e semitransparente com pausa/retomada e finalizar/registrar; tocar no tempo volta à ficha ativa. Mantém a duração e a sincronização existentes. Aeróbico sem mudanças.
+
+
+## Versão 18.9 — 08/12/2026
+O cronômetro flutuante tem botão × para cancelar e zerar a sessão em andamento, com confirmação, sem excluir fichas ou histórico. Fundo com opacidade de 62% (antes 84%) e menor desfoque. Demais funções preservadas.
