@@ -203,12 +203,15 @@ html,body{overflow-x:clip}
 }
 @media print{.quicknav{position:static!important}}
 </style><style id="active-sheet-sticky-1811">
-/* Versão 18.11 — ficha ativa fixa durante o treino */
+/* Versão 18.11 — ficha ativa flutuante e fixa durante todo o treino */
 body.timerActive188 #planPanel{
-  position:sticky;
+  position:fixed;
   top:calc(76px + env(safe-area-inset-top,0px));
+  right:max(12px,env(safe-area-inset-right,0px));
+  bottom:calc(76px + env(safe-area-inset-bottom,0px));
   z-index:900;
-  max-height:calc(100dvh - 164px - env(safe-area-inset-bottom,0px));
+  width:min(520px,calc(100vw - 24px));
+  max-height:none;
   overflow:auto;
   overscroll-behavior:contain;
   scrollbar-gutter:stable;
@@ -236,8 +239,26 @@ body.timerActive188 #planPanel #planTitle{color:#d7ffb7}
 @media(max-width:720px){
   body.timerActive188 #planPanel{
     top:calc(70px + env(safe-area-inset-top,0px));
-    max-height:calc(100dvh - 158px - env(safe-area-inset-bottom,0px));
+    right:max(8px,env(safe-area-inset-right,0px));
+    bottom:calc(72px + env(safe-area-inset-bottom,0px));
+    left:max(8px,env(safe-area-inset-left,0px));
+    width:auto;
   }
+}
+
+body.timerPaused188 #planPanel{
+  position:static!important;
+  inset:auto!important;
+  width:auto!important;
+  max-height:none!important;
+  overflow:visible!important;
+  box-shadow:0 10px 25px #0002;
+}
+body.timerPaused188 #planPanel::before{
+  content:"TREINO PAUSADO · TELA LIBERADA";
+  position:static;
+  background:rgba(76,61,31,.96);
+  color:#ffe0a3;
 }
 @media print{body.timerActive188 #planPanel{position:static;max-height:none;overflow:visible}}
 </style></head><body><main><header><div class="eyebrow">ACADEMIA · PLANEJADOR PESSOAL</div><div class="owner12">JUAN</div><h1>Meu Treino ABC <small style="font-size:13px;color:var(--accent)">18.11</small></h1><div class="release12">Versão 18.11 · Criada em <time datetime="2026-12-17">17/12/2026</time></div><section id="installPanel" aria-label="Instalar aplicativo" class="installTop"><button id="installApp" type="button" aria-describedby="installHint"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 6v8m-3-3 3 3 3-3M10 18h4"/></svg><span><strong>INSTALAR O APP</strong><small>Grátis · Adicione à sua tela inicial</small></span><span class="installArrow" aria-hidden="true">↓</span></button><p id="installHint" aria-live="polite">Toque para instalar no celular ou computador.</p></section><p class="muted">Monte sua ficha, compare a ênfase muscular e encontre alternativas com os aparelhos disponíveis.</p><p class="hint">V18.11 · Nuvem como padrão, com cópia local preservada e opção de envio manual. Versão web instalável · Importe seu backup manualmente.</p></header>
@@ -517,7 +538,7 @@ function syncDurationField187(existing,k,d){const a=matchingTimer187(k,d),input=
 function showActiveSheet188(){const a=activeTimer187();if(!a)return;setTab(a.tab);document.getElementById('planPanel').scrollIntoView({behavior:'instant',block:'start'});}
 function openTimerChooser188(){if(activeTimer187()){showActiveSheet188();return;}const list=$('timerChooseList188');list.replaceChildren();for(const k of keys){const n=(state.plans[k]||[]).length;const b=document.createElement('button');b.type='button';b.disabled=!n;b.innerHTML='<span class="timerChoiceLetter188">'+(k==='D'?'ABS':k)+'</span><span class="timerChoiceText188"><b>'+esc(titles[k])+'</b><small>'+(n?n+' exercício(s) · iniciar treino':'Ficha vazia · adicione exercícios')+'</small></span>';b.addEventListener('click',()=>startTimer187(k));list.append(b);}if(!$('timerChoose188').open)$('timerChoose188').showModal();}
 function startTimer187(k){if(activeTimer187())return;if(!keys.includes(k)||!(state.plans[k]||[]).length){alert('Adicione exercícios à ficha antes de iniciar.');return;}ensure().activeTimer187={tab:k,date:today(),accumulatedMs:0,runningSince:Date.now()};persist();if($('timerChoose188').open)$('timerChoose188').close();drawTimer187();showActiveSheet188();}
-function drawDock188(a){const dock=$('timerDock188');dock.hidden=!a;document.body.classList.toggle('timerActive188',!!a);const jump=$('timerJump188');jump.textContent=a?'⏱ Voltar à ficha em andamento':'⏱ Iniciar treino';if(!a)return;const paused=a.runningSince===null;dock.dataset.paused=String(paused);$('timerDockLabel188').textContent=(a.tab==='D'?'ABS':'Treino '+a.tab)+(paused?' · pausado':'');$('timerDockClock188').textContent=formatTime187(elapsedTimer187(a));const p=$('timerDockPause188');p.textContent=paused?'▶':'Ⅱ';p.title=paused?'Retomar cronômetro':'Pausar cronômetro';p.setAttribute('aria-label',p.title);}
+function drawDock188(a){const dock=$('timerDock188');dock.hidden=!a;document.body.classList.toggle('timerActive188',!!a);document.body.classList.remove('timerPaused188');const jump=$('timerJump188');jump.textContent=a?'⏱ Voltar à ficha em andamento':'⏱ Iniciar treino';if(!a)return;const paused=a.runningSince===null;document.body.classList.toggle('timerPaused188',paused);dock.dataset.paused=String(paused);$('timerDockLabel188').textContent=(a.tab==='D'?'ABS':'Treino '+a.tab)+(paused?' · pausado':'');$('timerDockClock188').textContent=formatTime187(elapsedTimer187(a));const p=$('timerDockPause188');p.textContent=paused?'▶':'Ⅱ';p.title=paused?'Retomar cronômetro':'Pausar cronômetro';p.setAttribute('aria-label',p.title);}
 
 function pauseTimer187(){const a=activeTimer187();if(!a)return;const now=Date.now();if(a.runningSince===null){a.runningSince=now;}else{const ms=a.accumulatedMs+Math.max(0,now-a.runningSince);if(ms>maxDuration187*1000){alert('Cronômetro acima de 24 horas. Cancele e informe a duração manualmente.');return;}a.accumulatedMs=ms;a.runningSince=null;}persist();drawTimer187();}
 function finishTimer187(){const a=activeTimer187();if(!a)return;if(elapsedTimer187(a)>maxDuration187){alert('Cronômetro acima de 24 horas. Cancele e informe a duração manualmente.');return;}if(a.runningSince!==null){const now=Date.now();a.accumulatedMs+=Math.max(0,now-a.runningSince);a.runningSince=null;persist();}drawTimer187();window.trackOpen8(a.tab,a.date)}

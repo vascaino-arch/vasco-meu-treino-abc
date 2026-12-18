@@ -88,4 +88,4 @@ O menu de atalhos permanece fixo no topo durante a rolagem. Em celulares, os set
 
 
 ## Versão 18.11 — 17/12/2026
-Ao iniciar um treino, a ficha escolhida permanece fixa abaixo do menu de atalhos. O painel mostra exercícios, séries, repetições e cargas, permite rolagem interna e continua acessível durante o acompanhamento da sessão. Ao finalizar ou cancelar o cronômetro, a ficha volta ao comportamento normal.
+Ao iniciar um treino, a ficha escolhida fica flutuante e fixa abaixo do menu de atalhos, mostrando exercícios, séries, repetições e cargas durante toda a sessão. Ao pausar o cronômetro, o painel volta ao lugar normal e libera a tela para pesquisar no restante do aplicativo; ao retomar, a ficha torna-se fixa novamente. Ao finalizar ou cancelar, o comportamento normal é restaurado.
