@@ -91,5 +91,9 @@ O menu de atalhos permanece fixo no topo durante a rolagem. Em celulares, os set
 Ao iniciar um treino, a ficha escolhida fica flutuante e fixa abaixo do menu de atalhos, mostrando exercícios, séries, repetições e cargas durante toda a sessão. Ao pausar o cronômetro, o painel volta ao lugar normal e libera a tela para pesquisar no restante do aplicativo; ao retomar, a ficha torna-se fixa novamente. Ao finalizar ou cancelar, o comportamento normal é restaurado.
 
 
+## Versão 18.13
+
+- Faixa da ficha ativa integrada à borda superior, com transparência, e cronômetro flutuante mais compacto e translúcido.
+
 ## Versão 18.12 — 18/12/2026
 Correção do modo de treino: o menu de atalhos fica preso no topo e a ficha ativa encaixa imediatamente abaixo, sem deslocar a página ao iniciar o cronômetro. A ficha usa posicionamento fixo reforçado durante toda a rolagem. Ao pausar, a ficha libera a tela; ao retomar, volta à posição fixa.
