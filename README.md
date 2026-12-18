@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.11
+# JUAN — Meu Treino ABC 18.12
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -89,3 +89,7 @@ O menu de atalhos permanece fixo no topo durante a rolagem. Em celulares, os set
 
 ## Versão 18.11 — 17/12/2026
 Ao iniciar um treino, a ficha escolhida fica flutuante e fixa abaixo do menu de atalhos, mostrando exercícios, séries, repetições e cargas durante toda a sessão. Ao pausar o cronômetro, o painel volta ao lugar normal e libera a tela para pesquisar no restante do aplicativo; ao retomar, a ficha torna-se fixa novamente. Ao finalizar ou cancelar, o comportamento normal é restaurado.
+
+
+## Versão 18.12 — 18/12/2026
+Correção do modo de treino: o menu de atalhos fica preso no topo e a ficha ativa encaixa imediatamente abaixo, sem deslocar a página ao iniciar o cronômetro. A ficha usa posicionamento fixo reforçado durante toda a rolagem. Ao pausar, a ficha libera a tela; ao retomar, volta à posição fixa.
