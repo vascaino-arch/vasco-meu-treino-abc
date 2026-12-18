@@ -1,4 +1,4 @@
-# JUAN — Meu Treino ABC 18.10
+# JUAN — Meu Treino ABC 18.11
 
 Aplicativo pessoal de musculação com catálogo de exercícios, fichas A/B/C/ABS, diário de treino e sincronização entre dispositivos.
 
@@ -85,3 +85,7 @@ O cronômetro flutuante tem botão × para cancelar e zerar a sessão em andamen
 
 ## Versão 18.10 — 17/12/2026
 O menu de atalhos permanece fixo no topo durante a rolagem. Em celulares, os sete destinos ficam em uma faixa horizontal compacta e deslizável, preservando o acesso a Mapa muscular, Biblioteca, Minha ficha, Equipamentos, Aeróbico, Progresso e Backup sem cobrir grande parte do conteúdo.
+
+
+## Versão 18.11 — 17/12/2026
+Ao iniciar um treino, a ficha escolhida permanece fixa abaixo do menu de atalhos. O painel mostra exercícios, séries, repetições e cargas, permite rolagem interna e continua acessível durante o acompanhamento da sessão. Ao finalizar ou cancelar o cronômetro, a ficha volta ao comportamento normal.
