@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "JUAN — Meu Treino ABC 18.13",
+  "name": "Meu Treino · fichas personalizadas",
   "short_name": "Treino ABC",
-  "description": "Aplicativo de treino com faixas estimadas de frequência cardíaca por idade, fichas e sincronização.",
+  "description": "Aplicativo de treino com fichas personalizadas, exercícios e sincronização.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
