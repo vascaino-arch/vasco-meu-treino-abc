@@ -1,4 +1,4 @@
-const CACHE_NAME='meu-treino-v18-20-seletor';
+const CACHE_NAME='meu-treino-v18-21-relatorios';
 const APP_SHELL=['./','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./supabase-config.js'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await Promise.allSettled(APP_SHELL.map(p=>cache.add(new Request(p,{cache:'reload'}))));await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>(k.startsWith('juan-treino-abc-')||k.startsWith('meu-treino-'))&&k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim();})()));
